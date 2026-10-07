@@ -101,15 +101,15 @@ public class App {
         // valor1-=valor2; //valor1=valor1-valor2
 
         //Condiciones if-else
-        int numero=3;
-        int numero2=5;
-        int resultado;
+        // int numero=3;
+        // int numero2=5;
+        // int resultado;
 
-        if(numero>numero2){
-            //Si se cumple hara esto
-            // System.out.println("Numero > numero2");
-            resultado=numero+numero2;
-        }
+        // if(numero>numero2){
+        //     //Si se cumple hara esto
+        //     // System.out.println("Numero > numero2");
+        //     resultado=numero+numero2;
+        // }
 
         // else{
         //     //Si no se cumple hara esto
@@ -182,5 +182,43 @@ public class App {
 
         
 
+    //CLASE 4: BUCLES
+    //ESTRCTURAS FOR (PARA)
+    // for (int i=0; i<=5; i++){
+    //     System.out.println(i);
+
+
+    // }
+
+        // ESTRUCTURA WHILE (MIENTRAS)
+
+    //     int i=0;
+    //     while(i<0) {
+    //         System.out.println(i);
+    //         i++;
+    //     }
+
+    //     //ESTRUCTURA DO-WHILE (HACER-MIENTRAS)
+
+    //     i=0;
+    //  do {
+    //     System.out.println(i);
+    //     i++;
+    //    } while(i<0);
+
+
+
+    //CLASE 5: Bucles anidados y funciones
+    for (int i=1; i<=4; i++){
+        if(i%2==0){
+            System.out.print("Par: ");
+         for (int j=i; j<=4; j++){
+             System.out.print("*");
+         }
+        
+            System.out.println();
+        
+        }
+     }
     }
 }
