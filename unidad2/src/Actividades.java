@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Actividades {
     @SuppressWarnings("resource")
 
-        //DEFINIR FUNCIONES ACTIVIDADES DE CLASE
+        //DEFINIR FUNCIONES ACTIVIDADES DE CLASE DIAPOSITIVA 24
 
         
             final static double PI = 3.15;
@@ -484,32 +484,112 @@ public class Actividades {
         
         }
      
-       
+       public static void actividaddia24(){
+
+        // Crear las funciones esPar, esDivisible2y3 y un procedimiento
+        // para imprimir los números pares divisibles por 2 y 3 que hay entre 1 y 20
+        
+// Imprimir los numeros pares divisibles por 2 y 3 que hay entre 1 y 20
+            
+            System.out.println("Numeros pares divisibles por 2 y 3 entre 1 y 20:");
+
+            // Recorremos los numeros del 1 al 20
+            for (int i = 1; i <= 20; i++) {
+                // Comprobamos si el numero es par y divisible entre 2 y 3 a la vez
+                if (i % 2 == 0 && i % 3 == 0) {
+                    System.out.println(i);
+                }
+            }
+
+       }
+
+          public static int digitosNumero(int n){ //actividades recursivas
+
+                    //Caso base
+                    if (n>=0 && n<=9)
+                        {return 1;
+                        }
+                    else{
+                        return 1+digitosNumero(n/10);}
+                 }
 
         
+        public static int funcionSuma(int n) {
+            // Función que devuelve la suma de los números naturales desde 1
+            // hasta N. Compara el código con el que se obtendría iterativo.
+
+            //Enfoque iterativo
+            // int suma = 0;
+            // for (int i = 1; i <= n; i++) {
+            //     suma += i;
+            // }
+            // return suma;
+
+            //Enfoque recursivo
+            //Caso base
+            if(n==1){
+                return 1;
+            } else {
+                //Paso recursivo
+                return n + funcionSuma(n - 1);}
+            }
+
+        public static int potencia(int a, int b) {
+                // Función que devuelve la potencia de un número a elevado a b. 
+                // Compara el código con el que se obtendría iterativo.
+
+                //Enfoque iterativo
+                // int potencia = 1;
+                // for (int i = 1; i <= b; i++) {
+                //     potencia = potencia * a;
+                // }
+                // return potencia;
+
+                //Enfoque recursivo
+                //Caso base
+                if(b==1){
+                    return a;
+                } else {
+                    //Paso recursivo
+                    return a * potencia(a, b - 1);
+                }
+            }
         
+        private static String convertirABinario(int num) {
+            // Función que convierte un número entero en su representación binaria.
+            if (num == 0) {
+              return "";
+            } else {
+              return convertirABinario(num / 2) + (num % 2);
+            }
+        }
+
 
     public static void main (String[] args) {
 
 
         double radio=3, altura=5;
-        calcularCilindro(radio, altura);
-        calcularVolumen(radio, altura);
-        actividadia9();
-        actividadia12();
-        activida1dia14();
-        actividad2dia14();
-        actividad2switchdia14();
-        actividad3dia14();
-        actividad1dia16();
-        actividad2dia16();
-        actividad3dia16();
-        actividad5dia16();
-        actividad6dia16();
-        actividadMCD();
-        actividadMCM();
-        actividaddia19();
-    
+        // calcularCilindro(radio, altura);
+        // calcularVolumen(radio, altura);
+        // actividadia9();
+        // actividadia12();
+        // activida1dia14();
+        // actividad2dia14();
+        // actividad2switchdia14();
+        // actividad3dia14();
+        // actividad1dia16();
+        // actividad2dia16();
+        // actividad3dia16();
+        // actividad5dia16();
+        // actividad6dia16();
+        // actividadMCD();
+        // actividadMCM();
+        // actividaddia19();
+        // actividaddia24();
+        // System.out.println(digitosNumero(37));
+        // System.out.println(funcionSuma(3));
+        // System.out.println(potencia(3,2));
+        // System.out.println(convertirABinario(10));
 
 
 

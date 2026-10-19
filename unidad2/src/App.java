@@ -14,6 +14,7 @@ public class App {
      * Funcion main para ejecutar el programa
      * @param args Argumentos de la linea de comandosS
      */
+    
     public static void main(String[] args) {
         // double edad;
         // edad = 18;
@@ -209,16 +210,118 @@ public class App {
 
 
     //CLASE 5: Bucles anidados y funciones
-    for (int i=1; i<=4; i++){
-        if(i%2==0){
-            System.out.print("Par: ");
-         for (int j=i; j<=4; j++){
-             System.out.print("*");
-         }
+    // for (int i=1; i<=4; i++){
+    //     if(i%2==0){
+    //         System.out.print("Par: ");
+    //      for (int j=i; j<=4; j++){
+    //          System.out.print("*");
+    //      }
         
-            System.out.println();
+    //         System.out.println();
         
-        }
-     }
+    //     }
+    //  }
+
+    //FUNCIONES RECURSIVAS
+    // int n=5;
+    // System.out.println("El factorial de " + n + " es: " + calcularFactorial(n));
+    // int n=5;
+    // System.out.println("El factorial de " + n + " es: " + calcularFactorial(n));
+    
+        // int a = 254;
+        // System.out.println(funcion(a, 2));
+        // System.out.println(funcionSuma(3, 5));
+        // System.out.println(potencia(2, 3));
+        // System.out.println(convertirABinario(10));
+        // System.out.println(funcionpotencia(3, 2));   
+        // // incre(4);
+    
+    //     int edad = -5;
+    // assert edad >= 0 : "Edad incorrecta";
+    // System.out.println("FIN");
+
+    // Ejemplo 1: Error de índice fuera de rango
+ int[] numeros = {10, 20, 30, 40, 50};
+ System.out.println("Elemento en posición 2: " + numeros[2]);
+ System.out.println("Elemento en posición 5: " + numeros[5]); // Error intencional
+ // Ejemplo 2: NullPointerException
+ String texto = null;
+ System.out.println("Longitud del texto: " + texto.length()); // Error intencional
+ // Ejemplo 3: Error lógico - debería imprimir solo números pares
+ System.out.println("Números pares del 1 al 10:");
+ for (int i = 1; i <= 10; i++) {
+ if (i % 2 != 0) { // Error intencional: debería ser == 0
+ System.out.println(i);
+ }
+ }
+ // Ejemplo 4: Error en cálculo de promedio
+ int[] calificaciones = {85, 90, 78, 92, 88};
+ int suma = 0;
+ for (int i = 0; i <= calificaciones.length; i++) { // Error intencional: debería ser <
+ suma += calificaciones[i];
+ }
+ double promedio = suma / calificaciones.length;
+ System.out.println("Promedio: " + promedio);
+ // Ejemplo 5: Bucle infinito intencional
+ int contador = 0;
+ while (contador < 5) {
+ System.out.println("Contador: " + contador);
+ // Falta incrementar el contador - error intencional
+ }
+    
+
+
+
     }
-}
+    
+        // //FUNCIONES RECURSIVAS.
+        // public static long  calcularFactorial(int n) {
+        //     // Caso base: el factorial de 0 es 1
+        //     if (n == 0) {
+        //         return 1;
+        //     } else {
+        //     // Paso recursivo: n * factorial(n-1)
+        //     return n * calcularFactorial(n - 1);
+
+        //  }
+        // }
+
+
+        // public static int funcion(int num, int pos){
+        //     if(num < 10){
+        //         return num;
+        //     }else{
+        //         return   (funcion(num/10, pos-1)) + (num % 10) * (int) Math.pow(10, pos) ;
+        //     }
+
+
+            
+ 
+        // public static void incre(int n){
+        //      if(n>0){
+        //     System.out.print(n);
+        //     incre(n-1);
+
+        //  }
+        //     else
+        //         System.out.println();
+        //         }
+
+        public void imprimirdivision(){
+            try{
+                int resultado=dividir(10,3);
+                System.out.println(resultado);
+            }catch(Exception e){
+                System.out.println("Error1 " + e.getMessage());
+            }
+        }
+        public static int dividir(int numerador, int denominador) throws Exception {
+            
+            return numerador / denominador;}
+           
+
+
+        
+    }
+        
+
