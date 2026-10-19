@@ -434,78 +434,99 @@ public class Relacion1 {
 
     }
 
+    // función que comprueba si un número es primo siguiendo el pseudocódigo del enunciado
+    public static boolean esPrimo(int n) {
+        boolean primo = true;
+
+        // el 1 y menores no son primos
+        if (n <= 1) {
+            primo = false;
+        } else {
+            // compruebo si tiene divisores hasta la raíz cuadrada
+            for (int i = 2; i <= Math.sqrt(n); i++) {
+                if (n % i == 0) {
+                    primo = false;
+                    break; // rompo el bucle porque ya no es primo
+                }
+            }
+        }
+        return primo;
+    }
+
     public static void actividad9() {
         System.out.println("--- NÚMEROS PRIMOS DEL 1 AL 100 ---");
 
-        // recorro todos los números del 1 al 100
+        // recorro del 1 al 100 llamando a la función esPrimo()
         for (int n = 1; n <= 100; n++) {
-
-            // asumo que es primo hasta que se demuestre lo contrario
-            boolean primo = true;
-
-            // el 1 y los negativos no son primos
-            if (n <= 1) {
-                primo = false;
-            } else {
-                // pruebo a dividirlo entre todos los números desde 2 hasta su raíz cuadrada
-                for (int i = 2; i <= Math.sqrt(n); i++) {
-                    // si alguna división no da resto es que tiene un divisor, así que no es primo
-                    if (n % i == 0) {
-                        primo = false;
-                        break; // con break salgo del bucle porque ya sé que no es primo
-                    }
-                }
-            }
-
-            // si sigue siendo primo después de todas las comprobaciones lo muestro
-            if (primo) {
+            if (esPrimo(n)) {
                 System.out.print(n + " ");
             }
         }
 
         System.out.println();
+    }
 
+    // función que cuenta los dígitos pares que tiene un número
+    public static int contarPares(int numero) {
+        int pares = 0;
+        // paso el número a positivo con Math.abs por si meten un número negativo
+        int copia = Math.abs(numero);
+
+        // si el número es 0 directamente tiene 1 dígito par
+        if (copia == 0) {
+            return 1;
+        }
+
+        // voy sacando cifras de derecha a izquierda mientras queden dígitos
+        while (copia > 0) {
+            int digito = copia % 10; // con el resto de 10 me quedo con la última cifra
+            // si el resto entre 2 es cero es que es par y lo cuento
+            if (digito % 2 == 0) {
+                pares++;
+            }
+            copia = copia / 10; // quito la última cifra dividiendo entre 10
+        }
+
+        return pares; // devuelvo el total de pares encontrados
+    }
+
+    // función que cuenta los dígitos impares que tiene un número
+    public static int contarImpares(int numero) {
+        int impares = 0;
+        // paso el número a positivo con Math.abs por si meten un número negativo
+        int copia = Math.abs(numero);
+
+        // si el número es 0 no tiene ningún dígito impar
+        if (copia == 0) {
+            return 0;
+        }
+
+        // voy sacando cifras de derecha a izquierda mientras queden dígitos
+        while (copia > 0) {
+            int digito = copia % 10; // con el resto de 10 me quedo con la última cifra
+            // si el resto entre 2 no es cero es que es impar y lo cuento
+            if (digito % 2 != 0) {
+                impares++;
+            }
+            copia = copia / 10; // quito la última cifra dividiendo entre 10
+        }
+
+        return impares; // devuelvo el total de impares encontrados
     }
 
     public static void actividad10() {
-        // variables para contar pares, impares y una copia del número para no modificar
-        // el original
         int numero;
-        int pares = 0;
-        int impares = 0;
-        int copiaNumero;
-
         Scanner sc = new Scanner(System.in);
 
         // pido el número al usuario
         System.out.print("Introduce un número entero ➼ ");
         numero = sc.nextInt(); sc.nextLine();
 
-        // uso Math.abs por si el usuario mete un número negativo, así trabajo siempre
-        // con positivo
-        copiaNumero = Math.abs(numero);
+        // llamo a las dos funciones para contar pares e impares
+        int pares = contarPares(numero);
+        int impares = contarImpares(numero);
 
-        // si el número es 0 directamente cuento ese 0 como dígito par
-        if (copiaNumero == 0) {
-            pares = 1;
-        } else {
-            // voy sacando los dígitos de derecha a izquierda con el resto de dividir entre
-            // 10
-            while (copiaNumero > 0) {
-                int digito = copiaNumero % 10; // el resto me da el último dígito
-
-                // compruebo si ese dígito es par o impar
-                if (digito % 2 == 0) {
-                    pares++;
-                } else {
-                    impares++;
-                }
-
-                copiaNumero = copiaNumero / 10; // quito el último dígito dividiendo entre 10
-            }
-        }
-
-        // muestro el resultado con el mismo formato que pide el enunciado
+        // muestro el resultado exactamente con el formato del enunciado
         System.out.println("El " + numero + " contiene " + pares + " dígitos pares y " + impares + " dígitos impares");
 
     }
