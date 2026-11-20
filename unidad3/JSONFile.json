@@ -1,0 +1,13 @@
+    {
+ "firstName": "Rocio",
+ "lastName": "Requena González",
+ "age": 40,
+ "phoneNumbers": [
+ {
+ "type": "home",
+ "phone-number": "1234567890"
+ },
+ {
+ }
+ ]
+}

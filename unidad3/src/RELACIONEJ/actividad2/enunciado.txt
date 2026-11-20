@@ -1,0 +1,5 @@
+2. Construir una clase Racional que permita representar y manipular números racionales. Un
+número racional permite representar la relación a/b entre dos números enteros siendo a el
+numerador y b el denominador (distinto de cero). Se deben implementar los siguientes métodos para
+la clase Racional:  asignaNumerador(int x), asignaDenominador(int y), imprimirRacional(),
+las operaciones de suma, resta, producto y división y esIgual(Racional b). En main haz uso de ellas

@@ -1,0 +1,9 @@
+Actividad: Crea las clases en JAVA con sus correspondientes
+constructores y funciones necesarias para mostrar información y
+modificar los atributos del siguiente diagrama de clases
+Después haz un ejemplo de ejecución.
+Ten cuenta las mismas consideraciones
+comentadas en la actividad anterior y para
+las pruebas utiliza el fichero Prueba2.java
+
+DIAPOSITIVA 19

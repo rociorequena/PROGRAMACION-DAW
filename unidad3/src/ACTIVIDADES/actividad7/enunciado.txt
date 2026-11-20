@@ -1,0 +1,16 @@
+Actividades lectura/escritura
+1)Implementa un procedimiento que lee el contenido de un
+fichero, solicita una palabra por teclado y dice cuántas veces
+aparece en el texto. Una vez leas la línea con readLine, usa
+Scanner con useDelimeter("\\s+") para separar por uno o varios
+espacios y equalsIgnoreCase para ignorar caso Hola y hola.
+2)Implementa un procedimiento que lee el contenido de un
+fichero, cuya ruta le indicas por teclado, y lo escribe en otro
+fichero con el mismo nombre y añadiendo copia y fecha.
+Ejemplo: fichero→ fichero_copia_yyyy_mm_dd.txt. Recuerda
+usar LocalDate.now() y que para sacar el nombre sin la
+extensión puedes usar nombre.substring(0,
+nombre.lastIndexOf('.')); ¡¡Ojo que si no das extensión fallará!!
+Con fichero.getParent() tendrás el path del archivo
+
+DIAPOSIIVA 31

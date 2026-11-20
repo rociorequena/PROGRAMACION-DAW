@@ -1,0 +1,13 @@
+Actividad: Crea las clases en JAVA con sus correspondientes
+constructores y funciones necesarias para mostrar información y
+modificar los atributos del siguiente diagrama E-R
+Este sería el modelo relacional de
+este diagrama E-R y que aprenderéis
+a hacer en Bases de Datos.
+Ten cuenta las mismas
+consideraciones comentadas
+en la actividad anterior y
+para las pruebas utiliza el
+fichero Prueba3.java
+
+DIAPOSITIVA 20

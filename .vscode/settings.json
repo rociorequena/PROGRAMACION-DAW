@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "unidad3/src",
+        "unidad2/src"
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ]
+}

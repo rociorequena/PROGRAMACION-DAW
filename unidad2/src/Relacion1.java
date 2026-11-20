@@ -208,6 +208,7 @@ public class Relacion1 {
                     System.out.println("10 - 11: Base de Datos");
                     System.out.println("11 - 12: RECREO");
                     System.out.println("12 - 13: Base de Datos");
+           
                     System.out.println("13 - 14: Programación");
                     System.out.println("14 - 15: Programación");
                     break;
@@ -264,13 +265,13 @@ public class Relacion1 {
         // variables para guardar el puesto, los días de viaje, el estado civil y todo
         // lo del sueldo
         int puesto;
-        int diasVisita;
-        int estado;
-        double salarioBase = 0;
-        double totalDietas;
-        double bruto;
-        double porcIrpf = 0;
-        double descuentoIrpf;
+        int diasVisita;//(Al cliente)
+        int estado;//(si es casao o no)
+        double salarioBase = 0; //(lo vamos aumentando tipo contador)
+        double totalDietas;//(lo que cubre la comida)
+        double bruto;//(antes de los impuestos)
+        double porcIrpf = 0;//(porcentaje de retencion segun si estas o no casado)
+        double descuentoIrpf;//(irpf que le descuentan a los trabajadores)
         double salarioFinal;
 
         Scanner sc = new Scanner(System.in);
@@ -334,7 +335,7 @@ public class Relacion1 {
         System.out.println("Dietas (" + diasVisita + " días de visita):      " + totalDietas);
         System.out.println("----------------------------------------------");
         System.out.println("Sueldo bruto:                     " + bruto + " €");
-        System.out.println("Retención IRPF (" + (int) porcIrpf + "%):            " + descuentoIrpf);
+        System.out.println("Retención IRPF (" + (int) porcIrpf + "%):            " + descuentoIrpf); //he puesto int para que me salga el numero en entero sin decimales
         System.out.println("----------------------------------------------");
         System.out.println("Sueldo neto a cobrar:             " + salarioFinal);
         System.out.println("----------------------------------------------");
@@ -581,11 +582,11 @@ public class Relacion1 {
         // actividad3();
         // actividad4();
         // actividad5();
-        actividad6();
+        // actividad6();
         // actividad7();
         // actividad8();
         // actividad9();
-        // actividad10();
+        actividad10();
         // ampliacion();
 
     }

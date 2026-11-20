@@ -1,0 +1,4 @@
+Hola a todos este es un fichero de prueba.
+Hola mundo, estamos aprendiendo a manejar ficheros en Java.
+hola de nuevo y adios.
+

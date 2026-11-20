@@ -1,0 +1,5 @@
+3. Crea el proyecto que tenga las clases equivalentes a las entidades del diagrama E-R, estas clases
+estarán completas con sus métodos y un método que imprime sus valores. De este proyecto
+generarás el package jar para incluirlo en un nuevo proyecto. Este proyecto va a incluir las clases
+que salen de las relaciones N:N y el fichero Prueba.java en cuyo main harás uso de las funciones
+creadas. 

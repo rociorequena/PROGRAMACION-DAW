@@ -1,1 +1,8 @@
-*.txt
+# Binarios compilados
+bin/
+unidad3/bin/
+*.class
+
+# Permitir los .jar del proyecto
+!lib/*.jar
+!unidad3/src/RELACIONEJ/actividad3/entidades.jar

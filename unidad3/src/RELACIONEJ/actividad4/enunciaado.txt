@@ -1,0 +1,8 @@
+4. Crea una aplicación que pida la ruta de dos ficheros de texto y de una ruta de destino (solo la ruta
+del directorio). Debes copiar el contenido de los dos ficheros en uno, además, este tendrá el nombre
+de los dos ficheros separados por un guion bajo y se guardará en la ruta de destino que le hayamos
+indicado.
+Por ejemplo, si tengo un fichero A.txt con «ABC» como contenido, un fichero B.txt con «DEF» y
+una ruta de destino D:\, el resultado sera un fichero llamado A_B.txt en la ruta D:\ con el contenido
+«ABC
+DEF».

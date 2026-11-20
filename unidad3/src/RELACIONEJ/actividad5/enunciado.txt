@@ -1,0 +1,3 @@
+5. Crea una clase con un procedimiento que lee el fichero heroes.json para obtener un formato tabla
+de salida con la información los héroes de DC cuyo superhero empieza por ‘G’. (utiliza
+startsWith("G")). La letra y el fichero se pasan como parámetro.

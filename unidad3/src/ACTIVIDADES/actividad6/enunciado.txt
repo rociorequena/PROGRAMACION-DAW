@@ -1,0 +1,11 @@
+Actividad: Ahora considera el formato jugador1=3
+Actividad: ¿Qué cambia si tuviera el siguiente
+contenido? Prueba este código para ver qué pasa.
+jugador1 3 jugador2 4
+jugador3 1
+Actividad: ¿Y si se procesara este formato?
+Jugador1=3, jugador2=4, jugador3=1
+Habría que usar useDelimiter("[=,\\s]+");
+
+
+DIAPOSITIVA 28

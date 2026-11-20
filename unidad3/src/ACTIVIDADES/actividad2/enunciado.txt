@@ -1,0 +1,8 @@
+Actividad: Crea las clases en JAVA con sus correspondientes
+constructores y funciones necesarias para mostrar información y
+modificar los atributos del siguiente diagrama de clases
+Después haz una clase Preba.java que utilice ambas clases, a modo de package, para que se
+creen personas, una con el contructor por defecto y otra con parámetros y se le vayan
+modificando los datos de los atributos y se muestre el resultado
+
+DIAPOSITIVA 18

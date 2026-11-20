@@ -1,0 +1,4 @@
+Actividad: Realiza el programa que saca el negativo de una imagen según el color RGB (255 - rojo, 255 - verde y 255 - azul)
+
+DIAPOSITIVA 33
+
