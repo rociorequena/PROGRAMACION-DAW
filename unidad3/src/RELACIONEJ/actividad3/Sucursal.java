@@ -30,7 +30,7 @@ public class Sucursal {
         this.ciudad = copia.getCiudad();
     }
 
-    // aqui creamos los set y los get para acceder a los datos
+    // aqui creamos los set y los get 
     public int getNumero() {
         return this.numero;
     }

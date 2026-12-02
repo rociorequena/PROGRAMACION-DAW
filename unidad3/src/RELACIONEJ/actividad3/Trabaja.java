@@ -43,7 +43,7 @@ public class Trabaja {
         this.dia = copia.getDia();
     }
 
-    // aqui creamos los set y los get para acceder a los datos de la relacion
+    // aqui creamos los set y los get 
     public Empleado getEmpleado() {
         return this.empleado;
     }

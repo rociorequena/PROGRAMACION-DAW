@@ -1,0 +1,19 @@
+========== NUEVO ENFRENTAMIENTO ==========
+Mago 1: Rocio
+Mago 2: Miguel
+Rocio (Vida: 100) | Miguel (Vida: 100)
+Rocio (Vida: 83) | Miguel (Vida: 100)
+Rocio (Vida: 83) | Miguel (Vida: 88)
+Rocio (Vida: 83) | Miguel (Vida: 76)
+Rocio (Vida: 66) | Miguel (Vida: 76)
+Rocio (Vida: 66) | Miguel (Vida: 64)
+Rocio (Vida: 49) | Miguel (Vida: 64)
+Rocio (Vida: 32) | Miguel (Vida: 64)
+Rocio (Vida: 32) | Miguel (Vida: 52)
+Rocio (Vida: 32) | Miguel (Vida: 40)
+Rocio (Vida: 15) | Miguel (Vida: 40)
+Rocio (Vida: 15) | Miguel (Vida: 28)
+Rocio (Vida: 15) | Miguel (Vida: 16)
+Rocio (Vida: -2) | Miguel (Vida: 16)
+GANADOR: Miguel
+========== FIN DEL ENFRENTAMIENTO ==========

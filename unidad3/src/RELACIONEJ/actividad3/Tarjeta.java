@@ -43,7 +43,7 @@ public class Tarjeta {
         }
     }
 
-    // aqui creamos los set y los get para poder leer y modificar los datos
+    // aqui creamos los set y los get 
     public String getNumero() {
         return this.numero;
     }

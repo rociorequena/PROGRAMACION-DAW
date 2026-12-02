@@ -38,7 +38,7 @@ public class Vende {
         this.precioVenta = copia.getPrecioVenta();
     }
 
-    // aqui creamos los set y los get para acceder a los datos de la venta de forma controlada
+    // aqui creamos los set y los get 
     public Sucursal getSucursal() {
         return this.sucursal;
     }

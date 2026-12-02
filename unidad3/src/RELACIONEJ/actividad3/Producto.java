@@ -43,7 +43,7 @@ public class Producto {
         }
     }
 
-    // aqui creamos los set y los get correspondientes
+    // aqui creamos los set y los get 
     public String getCodigo() {
         return this.codigo;
     }

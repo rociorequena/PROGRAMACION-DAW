@@ -46,7 +46,7 @@ public class Empleado {
         this.telefonos = copia.getTelefonos();
     }
 
-    // aqui creamos los set y los get para acceder y modificar cada campo de forma segura
+    // aqui creamos los set y los get 
     public String getLegajo() {
         return this.legajo;
     }

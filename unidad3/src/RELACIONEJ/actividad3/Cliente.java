@@ -52,7 +52,7 @@ public class Cliente {
         this.descuento = copia.getDescuento();
     }
 
-    // aqui creamos los set y los get porque el profesor pide que los accesos sean controlados
+    // aqui creamos los set y los get
     public String getCodigo() {
         return this.codigo;
     }

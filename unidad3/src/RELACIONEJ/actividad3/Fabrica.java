@@ -37,7 +37,7 @@ public class Fabrica {
         this.pais = copia.getPais();
     }
 
-    // aqui creamos los set y los get para acceder a los datos sin tocarlos a saco
+    // aqui creamos los set y los get 
     public String getCuit() {
         return this.cuit;
     }
