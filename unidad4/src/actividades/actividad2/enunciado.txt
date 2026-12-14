@@ -1,0 +1,3 @@
+Actividad 2: Realiza un programa que muestra tu horario y qué clases tienes hoy según el día de la semana.
+
+DIAPOSITIVA 7

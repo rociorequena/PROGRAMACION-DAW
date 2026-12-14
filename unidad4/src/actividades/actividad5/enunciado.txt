@@ -1,0 +1,10 @@
+Actividad 5: Una estación meteorológica registra las temperaturas de 4 localidades durante 7 días. Las temperaturas se almacenarán en una matriz de tipo double de 4 filas y 7 columnas. Cada fila representa una localidad que tendrás sus nombres en un array y cada columna representa un día de la semana que también recogerás en un array. El programa deberá:
+- Solicitar las temperaturas de todas las localidades durante los 7 días.
+- Mostrar la matriz con las temperaturas organizadas por localidad y día.
+- Calcular la temperatura media de cada localidad.
+- Calcular la temperatura media de cada día.
+- Mostrar la temperatura máxima y mínima registrada durante toda la semana.
+- Indicar qué localidad ha tenido la temperatura media más alta.
+- Mostrar qué día se ha registrado la temperatura más alta.
+
+DIAPOSITIVA 8

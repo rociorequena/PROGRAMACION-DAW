@@ -1,0 +1,3 @@
+Ejercicio 1: Escribe un programa que simule el comportamiento de una pila creando una función push y otra pop. La función push inserta un número al final del vector y devuelve el nuevo array. La función pop elimina el último número del array y lo devuelve. La clase tiene como atributo un vector y hay que hacer dos versiones:
+a) El vector de enteros es estático por lo que se incluye un atributo total que delimita el tope del vector para la operación push y pop y que hay que controlar para evitar fallo de acceso.
+b) El vector de enteros es dinámico y modifica su tamaño a medida que se realiza la operación de inserción y borrado. En este caso el atributo total es sólo informativo.

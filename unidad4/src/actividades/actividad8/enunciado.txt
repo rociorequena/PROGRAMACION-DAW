@@ -1,0 +1,10 @@
+Actividad 8: Declara un array de tipo String de X elementos para almacenar los nombres de alumnos y una matriz de tipo int de X filas y 3 columnas para almacenar 3 notas de cada alumno. El valor X lo solicitarás por teclado y solicitarás por teclado los datos de cada fila. La idea es recoger los nombres por un lado y las notas por otro.
+
+Realiza un menú para realizar las siguientes acciones:
+- Mostrar la tabla con nombres y calificaciones como el ejemplo.
+- Para un alumno dado, hay que mostrar su nota media.
+- ¿Cuántos alumnos tienen nota mayor o igual a una introducida en Nota2?
+- Para un alumno dado, hay que mostrar su nota máxima y mínima.
+- Realiza un vector por calificación (suspenso, aprobado, bien, notable, sobresaliente) que contenga la estadística de calificaciones de los alumnos según su media.
+
+DIAPOSITIVA 16

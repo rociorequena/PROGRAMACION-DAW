@@ -1,0 +1,11 @@
+TAREA individual: El juego de rol usando arrays
+
+- Vamos a definir la clase Personaje con los siguientes atributos: nombre, vida, tipo, ataque, defensa. Tipo será un enumerado con Caballero, Mago y Orco. Aparte de su constructor y get-set, tendrán como mínimo estos métodos específicos: atacar(Personaje) que calcula el daño recibido y estaVivo() para ver si está vivo.
+- La clase Batalla tendrá como atributos dos arrays de Personaje, uno para (Caballeros, Magos) y otro para Orcos, y los métodos que se ejecutarán en el siguiente orden en main tras crear el objeto de la clase Batalla vacío:
+  - CrearListaPersonaje: Crearás la lista de X personajes que son Caballero o Mago y otra Y con Orcos. Indicarás los parámetros de cada Personaje conforme los vas creando. Tú decides los valores que tendrá cada Personaje.
+  - MuestraListas: Muestra la información de los personajes almacenados en la lista.
+  - IniciaBatalla: Es la que inicia la ejecución de la pelea y comprueba quién ha ganado.
+- Al iniciar la batalla se tomará un personaje al azar de cada lista. Se realiza el combate entre ambos Personajes mediante turnos aleatorios y se muestra el resultado final cuando uno gana. El que gane, en el estado que quede, se enfrentará a otro adversario de la lista correspondiente. El Personaje que pierde se elimina de la lista, de manera que se gana la batalla cuando una de las dos listas se vacía. Al terminar se indicará cómo están los Personajes de la lista vencedora.
+- Ejemplo de cálculo de daño: Considerando los atributos (ataque, defensa) del Personaje, si el mago tiene (20,10) y el orco tiene (30,20). El mago recibiría de daño (30-10) y el orco (20-20).
+
+DIAPOSITIVA 26 - PROYECTO 1

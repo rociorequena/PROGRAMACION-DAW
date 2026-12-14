@@ -1,0 +1,7 @@
+Actividad 11: Hacer un vector con todo el contenido de la matriz y ordenarlo.
+Matriz de ejemplo de la diapositiva:
+A = [ 3  7  1 ]
+    [ 4 -4  2 ]
+    [ 5  0  5 ]
+
+DIAPOSITIVA 18

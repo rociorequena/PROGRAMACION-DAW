@@ -1,0 +1,1 @@
+Ejercicio 2: Escribir un programa que solicite al usuario cuántos números desea introducir y que muestre el vector original y el resultado en orden de mayor a menor. Puedes elegir el método de ordenación.

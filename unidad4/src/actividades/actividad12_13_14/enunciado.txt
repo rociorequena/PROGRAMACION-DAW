@@ -1,0 +1,8 @@
+Actividad 12: Otro caso similar es el problema de las 8 reinas. Esta es una posible solución. En este caso decidiremos la posición en la primera fila y se calculará desde ahí el resto. ¿Qué debe hacer la máquina?
+
+Respuesta a la pregunta (Actividad 12):
+La máquina coloca la primera reina en la fila 0 y la columna que elija el usuario. A partir de la fila 1, va probando columna por columna dónde puede poner una reina sin que la amenace ninguna de las ya colocadas (ni en la misma columna ni en las diagonales superiores). Si encuentra un sitio seguro, la coloca y pasa recursivamente a la siguiente fila. Si en una fila no puede colocar ninguna reina, da marcha atrás (backtracking), quita la reina que había puesto en la fila anterior y prueba en la siguiente columna hasta conseguir colocar las 8 reinas.
+
+Actividad 13 y Actividad 14: Problema de las 8 reinas. Vamos a resolverlo partiendo del pseudocódigo fijando la posición de la primera reina (algoritmo principal + funciones recursivas resolver y esSeguro).
+
+DIAPOSITIVAS 23, 24 Y 25

@@ -1,0 +1,2 @@
+Ejercicio 6: Utilizando las funciones de String. Diseña una función que 
+indique si una frase es palíndroma. Es decir, sin poner las tildes, se quitarán los espacios y se puede leer igual de izquierda a derecha que de derecha a izquierda. Ejemplo: "Dábale arroz a la zorra el abad" es igual en ambos sentidos. Otro sería: "Acaso hubo búhos acá". Utiliza funciones para quitar los espacios y comparar.

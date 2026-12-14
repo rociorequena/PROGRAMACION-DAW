@@ -1,0 +1,1 @@
+Ejercicio 4: Escribir un programa que valide el décimo de la bonoloto. Tendrás un array con los valores correctos y otro el que introduzca el usuario. El programa verificará cuántos aciertos ha tenido.

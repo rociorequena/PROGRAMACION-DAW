@@ -1,0 +1,8 @@
+Actividad 4: Desarrolla un programa en Java que permita gestionar las calificaciones de 10 alumnos de una clase. Las notas se almacenarán en un array de enteros. El programa deberá mostrar un menú para cada acción:
+- Solicitar por teclado las notas de los 10 alumnos, comprendidas entre 0 y 10.
+- Mostrar todas las notas almacenadas.
+- Calcular la nota media de la clase. Si no hay notas dará un error.
+- Mostrar la nota más alta y la más baja.
+- Indicar cuántos alumnos han aprobado y cuántos han suspendido.
+
+DIAPOSITIVA 8

@@ -1,0 +1,4 @@
+Actividad 1: Realiza una función que busca un número en un array e indica dónde está o devuelve -1. 
+Haz una variante para que con {4,5,3,7,5} sólo indique la primera aparición.
+
+DIAPOSITIVA 7

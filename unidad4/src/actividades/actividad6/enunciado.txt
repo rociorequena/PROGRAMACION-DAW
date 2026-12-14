@@ -1,0 +1,8 @@
+Actividad 6: Desarrolla un programa que solicite al usuario cuántos nombres quiere almacenar.
+- Crea un array de tipo String con el tamaño indicado.
+- Solicita los nombres y almacénalos en el array.
+- Muestra el nombre que ocupa la primera posición.
+- Muestra el nombre que ocupa la última posición.
+- Muestra todos los nombres almacenados.
+
+DIAPOSITIVA 15

@@ -1,0 +1,3 @@
+Ejercicio 7: Para las oposiciones de informática se van a sacar 5 bolas de entre 65 temas a estudiar. El opositor se ha estudiado los temas: 4, 11, 23, 34, 35, 36, 39, 50, 60 y 65. En un menú tendrás las siguientes acciones:
+1. Generar un vector aleatorio donde asegures que no se repita ningún número. Ejemplo: {1,60,44,12,23}
+2. Realiza una función que valide el vector generado con el vector del opositor y devuelva los temas que coinciden ordenados. Si hay coincidencias dile enhorabuena y si no, que lo sientes. En el ejemplo, dirá: "Temas coincidentes: 23, 60. Enhorabuena"

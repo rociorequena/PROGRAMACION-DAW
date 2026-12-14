@@ -1,0 +1,1 @@
+Ejercicio 5: Escribir una función que dadas dos matrices de x filas y 3 columnas devuelve la matriz donde la primera columna es la suma, la segunda columna el producto y la tercera columna la media entera de los correspondientes valores en las columnas de las matrices pasadas como argumento. El usuario introduce el valor x y los valores se generan aleatoriamente entre 1 y 10.

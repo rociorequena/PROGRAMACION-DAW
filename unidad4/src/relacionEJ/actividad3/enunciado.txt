@@ -1,0 +1,1 @@
+Ejercicio 3: Escribir una función que devuelve un array que contiene el valor máximo y mínimo del array introducido como parámetro.

@@ -1,0 +1,4 @@
+Actividad 7: Haz el último ejercicio de la relación 3 usando vector de Persona para guardar el contenido del fichero CSV y muestra el contenido con formato tabla.
+(Crea un vector de 10 Personas y ve asignando conforme vas creando con lo que vas leyendo)
+
+DIAPOSITIVA 15
